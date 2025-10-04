@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f6f6f6;
+}
+
+@theme {
+  --color-emirates-nav: #333333;
+  --color-emirates-red: #d71921;
+  --font-myfont: "SUSE Mono", sans-serif;
+  --font-sharp-font: "Share Tech", sans-serif;
+}
+
+.navbar-style:focus {
+  box-shadow: 0px 1px 10px;
+  z-index: 10;
+
+}
+
+.navbar-style {
+  @apply px-5 py-4 hover:bg-black font-medium inline-block;
+}
+
+.navbar-right-side {
+  @apply items-center gap-1 hover:bg-black px-3 py-4;
+}
+
+.button-tabs-active {
+  @apply border border-black border-x-1 border-b-0 border-y-0 py-5 px-5 text-red-400 bg-white;
+}
+
+.button-tabs-effect {
+  @apply border border-transparent border-y-transparent border-y-0 hover:border-black hover:border-l-1 hover:border-r-1 py-5 px-5 hover:border-b-0 hover:bg-white;
+}
+
+
+.text-hover-effect {
+  @apply hover:bg-slate-200 hover:text-red-400 hover:underline cursor-pointer w-fit mb-3;
+}
+
+
+.main-width {
+  @apply max-w-6xl mx-auto px-2 md:px-5;
+}
+
+.bg-banner-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url('https://c.ekstatic.net/ecl/aircraft-interior/premium-economy/emirates-premium-economy-seat-w1920x480.jpg?h=_WrZVzOa_-M3hhiFNdXD7g');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: -1;
+  height: 500px;
+  width: 100%;
+  filter: brightness(60%);
+}
+
+.wards-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("https://c.ekstatic.net/ecl/people/family/happy-family-walking-together-on-sunset-pb-w1920x480.jpg?h=A3vFMsistLeNBh6xIL7r1w");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 450px;
+  z-index: -1;
+  filter: brightness(60%);
+
+}
+
+
+.background-image-emirates {
+  background-image: url("https://c.ekstatic.net/ecl/food/seafood-meal-first-class-black-and-white-d1920x1159.jpg?h=L362FnrfWDR3jXt-jyeIsw");
+}
+
+.flight-details-button {
+  @apply w-full py-5 border lg:border-x-1 border-slate-300 hover:shadow-lg p-4 flex items-center justify-center text-slate-500 gap-2 transition;
+}
+
+.flight-button-active:hover {
+  box-shadow: 0px 1px 10px;
+}
+
+.flight-button-active {
+  @apply border-b-4 border-red-500 hover:shadow-lg p-4 flex items-center justify-center gap-2 font-bold transition;
+}
+
+.flight-details-button:hover {
+  box-shadow: 0px 1px 10px;
+}
+
+.card-shadow {
+  box-shadow: 0px 1px 4px rgb(155, 154, 154);
+  transition: 0.1s ease;
+}
+
+.card-shadow:hover {
+  box-shadow: 0px 1px 10px rgb(150, 150, 150);
+}
+
+.my-own-focus:focus {
+  box-shadow: 0px 2px 10px rgb(107, 107, 107);
+}
+
+.footer-top-text {
+  @apply block mb-2 font-medium font-sharp-font tracking-wide;
+}
